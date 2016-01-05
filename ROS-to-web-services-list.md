@@ -1,0 +1,2 @@
+- https://github.com/benkehoe/rostful
+- https://code.google.com/p/brown-ros-pkg/wiki/ROSProcessingjs (has an example of gscam to web browser)
